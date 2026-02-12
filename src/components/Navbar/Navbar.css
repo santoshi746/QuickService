@@ -1,0 +1,57 @@
+.navbar {
+  position: fixed;      /* use fixed instead of absolute */
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 999;         /* very high */
+  background: transparent;
+  transition: all 0.4s ease;
+}
+.navbar-transparent {
+  background-color: transparent;
+}
+
+/* Brand */
+.navbar-brand {
+  color: white !important;
+  text-transform: capitalize;
+}
+
+/* Nav links */
+.nav-link {
+  color: white !important;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect (+2px font size) */
+.nav-link:hover {
+  border-bottom: 3px white solid;
+}
+
+/* Toggler icon color */
+.navbar-toggler {
+  border-color: black;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='black' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+.navbar-transparent .nav-link,
+.navbar-transparent .navbar-brand {
+  color: white !important;
+}
+
+/* On scroll */
+.navbar-scrolled {
+  background: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-scrolled .nav-link,
+.navbar-scrolled .navbar-brand {
+  color: black !important;
+}
+@media (min-width: 768px) {
+  
+}

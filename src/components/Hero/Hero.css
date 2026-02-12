@@ -1,0 +1,24 @@
+.hero {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+}
+
+.hero-video {
+  position: sticky;
+  inset: 0;
+  width: 100vw;    
+  height: 100vh;
+  object-fit: cover;   
+  z-index: -1;
+}
+@media screen and (min-width: 768px)  {
+  .hero {
+    height: 700px !important;
+  }
+  .hero-video{
+    height: 700px !important;
+    object-fit: cover !important;
+  }
+}
