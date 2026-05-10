@@ -1,0 +1,44 @@
+html {
+  scroll-behavior: smooth;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+}
+.modal-box {
+  width: 350px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.form-range {
+  accent-color: goldenrod;
+}
+.progress {
+  background-color: #e9ecef;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  transition: width 0.4s ease-in-out;
+}
+
+.form-range::-webkit-slider-thumb {
+  background-color: #2563eb;
+}
+.draggable-bar {
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.draggable-bar .progress-bar {
+  transition: width 0.2s ease;
+}

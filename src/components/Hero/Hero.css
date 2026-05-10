@@ -1,0 +1,153 @@
+#carouselExampleFade img{
+  height: 720px !important;
+}
+.carousel-caption {
+  position: absolute;
+  top: 50%;
+  left: 8%;
+  /* background: rgba(0, 0, 0, 0.3); semi-transparent background */
+  transform: translateY(-50%);
+  width: 500px;
+  text-align: left;
+}
+.hero-buttons a{
+  transition: 0.3s;
+  animation: pulse 2s infinite ease-in-out;
+}
+
+@keyframes pulse {
+  0%   { transform: scale(0.8); }
+  50%  { transform: scale(1); }
+  100% { transform: scale(0.8); }
+}
+.caption-content {
+  opacity: 0;
+  transform: translateX(-120px);
+  transition: all 0.9s ease;
+}
+.carousel-item.active .caption-content {
+  opacity: 1;
+  transform: translateX(0);
+}
+.caption-content h1 {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-weight: bold;
+  font-size: 60px;
+  color: black;
+  margin-bottom: 20px;
+}
+.caption-content p {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: rgb(51, 50, 50);
+  margin-bottom: 25px; 
+}
+.service-badge{
+  position:absolute;
+  top:70px;
+  left:40px;
+  width:180px;
+  height:200px;
+  background:#000;
+  color:white;
+  border-radius:0 0 90px 90px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  font-weight:bold;
+  font-size:20px;
+  padding:20px;
+  z-index:10;
+  box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+.service-badge span{
+  line-height:1.4;
+}
+
+/* animation start position */
+.carousel-item .service-badge{
+  transform:translateY(-200px);
+  opacity:0;
+}
+
+/* animation when slide active */
+.carousel-item.active .service-badge{
+  animation:badgeDrop 0.8s ease forwards;
+}
+
+@keyframes badgeDrop{
+  0%{
+    transform:translateY(-200px);
+    opacity:0;
+  }
+  100%{
+    transform:translateY(0);
+    opacity:1;
+  }
+}
+@media (max-width: 991px){
+  .carousel{
+    top: 100px;
+  }
+  #carouselExampleFade img{
+  height: 720px !important;
+}
+.carousel-item .service-badge{
+  transform:translateY(-200px);
+  opacity:0;
+}
+.carousel-item.active .service-badge{
+  animation:badgeDrop 0.8s ease forwards;
+}
+.carousel-caption{
+  backdrop-filter: blur(10px);   /* blur effect */
+  -webkit-backdrop-filter: blur(10px);
+}
+.caption-content h1 {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-weight: bold;
+  font-size: 60px;
+  color: black;
+  margin-bottom: 20px;
+}
+.caption-content p {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: rgb(51, 50, 50);
+  margin-bottom: 25px; 
+  font-size: 1.5rem;
+}
+.carousel-caption {
+  position: absolute;
+  top: 55%;
+  /* left: 2%; */
+  transform: translateY(-60%);
+  width: 500px;
+  padding: 50px;
+  height: 350px;
+  text-align: left;
+}
+service-badge {
+    align-items: center;
+    background: #000;
+    border-radius: 0 0 90px 90px;
+    box-shadow: 0 10px 25px #0000004d;
+    color: #fff;
+    display: flex;
+    font-size: 20px;
+    font-weight: 700;
+    height: 200px;
+    justify-content: center;
+    left: 40px;
+    padding: 20px;
+    position: absolute;
+    text-align: center;
+    top: 70px !important;
+    width: 180px;
+    z-index: 10;
+}
+.hero-buttons a{
+  font-size: 2rem !important;
+}
+}
+
